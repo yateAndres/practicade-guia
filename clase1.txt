@@ -1,0 +1,4 @@
+clase1.txt
+Mi nombre es Andrés
+Estoy aprendiendo Git
+Esta es la versión original

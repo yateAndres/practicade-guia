@@ -2,3 +2,7 @@ clase1.txt
 Mi nombre es Andrés
 Estoy aprendiendo Git
 Esta es la versión original
+
+hola este va hacer mi segundo commit
+para seguir haciendo la  guia 
+ya vuelvo con el tercer commit
